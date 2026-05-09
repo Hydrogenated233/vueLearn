@@ -1,0 +1,16 @@
+#app {
+  margin-left: 20%;
+  margin-top: 3%;
+}
+.history-scroll {
+  max-height: 200px;
+  overflow-y: auto;
+
+  display: block;
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.dontBeSoWide{
+  max-width: 40%;
+}

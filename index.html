@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8">
+    <title>VueTest</title>
+    <link href="css/md3.css" rel="stylesheet" type="text/css" />
+    <link href="css/base.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div id="app">
+      <fieldset>
+        <input type="number" v-model="inputValue" placeholder="num:">
+        <button class="tonal" @click="handelChangeNum">new sim</button>
+        <button class="tonal" @click="step">step</button>
+      </fieldset>
+      <p>{{oddOrEven(num)}}</p>
+      <p>num: {{num}}</p>
+      <p>step to 4-2-1: {{totalStep}}</p>
+      <p>History num:</p>
+      <div class="history-scroll">
+        <li v-for="(hnum) in history">
+          {{hnum}}
+        </li>
+      </div>
+      <section v-if="!hideIntro" class="cards">
+        <article class="dontBeSoWide">
+          <hgroup>
+            <h2>Introduction</h2>
+          </hgroup>
+          <p>This is a Collatz conjecture simulator.</p>
+          <fieldset><button class="tonal" @click="hideIntro=true">Close</button></fieldset>
+        </article>
+      </section>
+    </div>
+    <script src="modules/vue.global.js"></script>
+    <script src="js/comp.js"></script>
+  </body>
+</html>
